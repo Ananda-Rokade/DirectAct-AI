@@ -1,5 +1,4 @@
-# DirectAct-AI (Lakshya-AI)
-
+# DirectAct-AI 
 **Define. Direct. Done.** — an AI agent that operates **Google Chrome** for you from natural-language
 instructions. It plans each step from the live page, asks you whenever it cannot continue safely
 (text **and** voice, strict 120-second reply window), and never closes your browser.
